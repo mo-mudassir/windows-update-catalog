@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "version": "2026-11-20T2017Z",
+  "version": "2026-11-23T2353Z",
   "current_cycle": "2026-11",
-  "checked_utc": "2026-11-20T20:17:57Z",
-  "catalog_url": "catalog/catalog-2026-11-20T2017Z.json",
-  "sha256": "e9f5941601c0141b666e8dc3991eaa187450ccfc2875738900485995d8812d18",
+  "checked_utc": "2026-11-23T23:53:11Z",
+  "catalog_url": "catalog/catalog-2026-11-23T2353Z.json",
+  "sha256": "0e866fbe20934de4d1dfd3494ee052656385339013cefe49b30857a5d184bfa4",
   "content_key": "ca661d38c064c3a8c6da63ce7aeb9e3ecab66287c75acc5752fbffb400c42934",
-  "previous": "catalog/catalog-2026-11-19T2037Z.json"
+  "previous": "catalog/catalog-2026-11-20T2017Z.json"
 }
