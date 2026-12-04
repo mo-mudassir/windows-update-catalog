@@ -23681,7 +23681,7 @@
     }
   },
   "schema": 2,
-  "checked_utc": "2026-12-04T07:55:54Z",
+  "checked_utc": "2026-12-04T20:50:02Z",
   "sources": [
     "https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information",
     "https://learn.microsoft.com/en-us/windows/release-health/release-information",
@@ -34679,6 +34679,13 @@
       },
       "enablement": true
     },
+    "26320.10137": {
+      "release": "11 26H2",
+      "channels": {
+        "Beta": "2026-12-04"
+      },
+      "enablement": true
+    },
     "26340.9212": {
       "release": "11 26H2",
       "channels": {
@@ -34774,6 +34781,13 @@
       "release": "11 26H2",
       "channels": {
         "Experimental": "2026-11-20"
+      },
+      "enablement": true
+    },
+    "26340.10147": {
+      "release": "11 26H2",
+      "channels": {
+        "Experimental": "2026-12-04"
       },
       "enablement": true
     },
@@ -35111,6 +35125,13 @@
       },
       "enablement": true
     },
+    "28020.3711": {
+      "release": "11 26H1",
+      "channels": {
+        "Beta (26H1)": "2026-12-04"
+      },
+      "enablement": true
+    },
     "28120.2242": {
       "release": "11 26H1",
       "channels": {
@@ -35262,6 +35283,13 @@
       "release": "11 26H1",
       "channels": {
         "Experimental (26H1)": "2026-11-20"
+      },
+      "enablement": true
+    },
+    "28120.3722": {
+      "release": "11 26H1",
+      "channels": {
+        "Experimental (26H1)": "2026-12-04"
       },
       "enablement": true
     },
@@ -35472,6 +35500,13 @@
       "release": "11 Future Platforms",
       "channels": {
         "Experimental (Future Platforms)": "2026-11-20"
+      },
+      "enablement": true
+    },
+    "29716.1001": {
+      "release": "11 Future Platforms",
+      "channels": {
+        "Experimental (Future Platforms)": "2026-12-04"
       },
       "enablement": true
     }
