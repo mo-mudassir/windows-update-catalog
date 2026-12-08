@@ -12702,6 +12702,94 @@
         }
       },
       "cves": {
+        "KB5132061": {
+          "total": 1,
+          "all_ids": [
+            "CVE-2026-111497"
+          ],
+          "critical": 1,
+          "exploited": [],
+          "critical_ids": [
+            "CVE-2026-111497"
+          ],
+          "disclosed": [
+            "CVE-2026-111497"
+          ],
+          "exploited_unknown": [],
+          "disclosed_unknown": []
+        },
+        "KB5132043": {
+          "total": 1,
+          "all_ids": [
+            "CVE-2026-111497"
+          ],
+          "critical": 1,
+          "exploited": [],
+          "critical_ids": [
+            "CVE-2026-111497"
+          ],
+          "disclosed": [
+            "CVE-2026-111497"
+          ],
+          "exploited_unknown": [],
+          "disclosed_unknown": []
+        },
+        "KB5131085": {
+          "total": 1,
+          "all_ids": [
+            "CVE-2026-111497"
+          ],
+          "critical": 0,
+          "exploited": [],
+          "critical_ids": [],
+          "disclosed": [
+            "CVE-2026-111497"
+          ],
+          "exploited_unknown": [],
+          "disclosed_unknown": []
+        },
+        "KB5131096": {
+          "total": 1,
+          "all_ids": [
+            "CVE-2026-111497"
+          ],
+          "critical": 0,
+          "exploited": [],
+          "critical_ids": [],
+          "disclosed": [
+            "CVE-2026-111497"
+          ],
+          "exploited_unknown": [],
+          "disclosed_unknown": []
+        },
+        "KB5131087": {
+          "total": 1,
+          "all_ids": [
+            "CVE-2026-111497"
+          ],
+          "critical": 0,
+          "exploited": [],
+          "critical_ids": [],
+          "disclosed": [
+            "CVE-2026-111497"
+          ],
+          "exploited_unknown": [],
+          "disclosed_unknown": []
+        },
+        "KB5132059": {
+          "total": 1,
+          "all_ids": [
+            "CVE-2026-111497"
+          ],
+          "critical": 0,
+          "exploited": [],
+          "critical_ids": [],
+          "disclosed": [
+            "CVE-2026-111497"
+          ],
+          "exploited_unknown": [],
+          "disclosed_unknown": []
+        },
         "KB5126653": {
           "total": 965,
           "all_ids": [
@@ -18327,94 +18415,6 @@
           "exploited_unknown": [],
           "disclosed_unknown": []
         },
-        "KB5132061": {
-          "total": 1,
-          "all_ids": [
-            "CVE-2026-111497"
-          ],
-          "critical": 1,
-          "exploited": [],
-          "critical_ids": [
-            "CVE-2026-111497"
-          ],
-          "disclosed": [
-            "CVE-2026-111497"
-          ],
-          "exploited_unknown": [],
-          "disclosed_unknown": []
-        },
-        "KB5132043": {
-          "total": 1,
-          "all_ids": [
-            "CVE-2026-111497"
-          ],
-          "critical": 1,
-          "exploited": [],
-          "critical_ids": [
-            "CVE-2026-111497"
-          ],
-          "disclosed": [
-            "CVE-2026-111497"
-          ],
-          "exploited_unknown": [],
-          "disclosed_unknown": []
-        },
-        "KB5131085": {
-          "total": 1,
-          "all_ids": [
-            "CVE-2026-111497"
-          ],
-          "critical": 0,
-          "exploited": [],
-          "critical_ids": [],
-          "disclosed": [
-            "CVE-2026-111497"
-          ],
-          "exploited_unknown": [],
-          "disclosed_unknown": []
-        },
-        "KB5131096": {
-          "total": 1,
-          "all_ids": [
-            "CVE-2026-111497"
-          ],
-          "critical": 0,
-          "exploited": [],
-          "critical_ids": [],
-          "disclosed": [
-            "CVE-2026-111497"
-          ],
-          "exploited_unknown": [],
-          "disclosed_unknown": []
-        },
-        "KB5131087": {
-          "total": 1,
-          "all_ids": [
-            "CVE-2026-111497"
-          ],
-          "critical": 0,
-          "exploited": [],
-          "critical_ids": [],
-          "disclosed": [
-            "CVE-2026-111497"
-          ],
-          "exploited_unknown": [],
-          "disclosed_unknown": []
-        },
-        "KB5132059": {
-          "total": 1,
-          "all_ids": [
-            "CVE-2026-111497"
-          ],
-          "critical": 0,
-          "exploited": [],
-          "critical_ids": [],
-          "disclosed": [
-            "CVE-2026-111497"
-          ],
-          "exploited_unknown": [],
-          "disclosed_unknown": []
-        },
         "KB5099538": {
           "total": 1,
           "all_ids": [
@@ -23681,7 +23681,7 @@
     }
   },
   "schema": 2,
-  "checked_utc": "2026-12-04T20:50:02Z",
+  "checked_utc": "2026-12-08T01:59:14Z",
   "sources": [
     "https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information",
     "https://learn.microsoft.com/en-us/windows/release-health/release-information",
