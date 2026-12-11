@@ -25437,10 +25437,11 @@
           "disclosed_unknown": []
         },
         "KB5131085": {
-          "total": 7,
+          "total": 8,
           "all_ids": [
             "CVE-2026-105550",
             "CVE-2026-105555",
+            "CVE-2026-122184",
             "CVE-2026-128180",
             "CVE-2026-81970",
             "CVE-2026-85937",
@@ -25455,10 +25456,11 @@
           "disclosed_unknown": []
         },
         "KB5131096": {
-          "total": 7,
+          "total": 8,
           "all_ids": [
             "CVE-2026-105550",
             "CVE-2026-105555",
+            "CVE-2026-122184",
             "CVE-2026-128180",
             "CVE-2026-81970",
             "CVE-2026-85937",
@@ -25473,11 +25475,12 @@
           "disclosed_unknown": []
         },
         "KB5131087": {
-          "total": 8,
+          "total": 9,
           "all_ids": [
             "CVE-2026-105550",
             "CVE-2026-105555",
             "CVE-2026-118281",
+            "CVE-2026-122184",
             "CVE-2026-128180",
             "CVE-2026-81970",
             "CVE-2026-85937",
@@ -25494,11 +25497,12 @@
           "disclosed_unknown": []
         },
         "KB5132061": {
-          "total": 8,
+          "total": 9,
           "all_ids": [
             "CVE-2026-105550",
             "CVE-2026-105555",
             "CVE-2026-119926",
+            "CVE-2026-122184",
             "CVE-2026-128180",
             "CVE-2026-81970",
             "CVE-2026-85937",
@@ -25513,11 +25517,12 @@
           "disclosed_unknown": []
         },
         "KB5132043": {
-          "total": 8,
+          "total": 9,
           "all_ids": [
             "CVE-2026-105550",
             "CVE-2026-105555",
             "CVE-2026-119926",
+            "CVE-2026-122184",
             "CVE-2026-128180",
             "CVE-2026-81970",
             "CVE-2026-85937",
@@ -25532,11 +25537,12 @@
           "disclosed_unknown": []
         },
         "KB5132059": {
-          "total": 8,
+          "total": 9,
           "all_ids": [
             "CVE-2026-105550",
             "CVE-2026-105555",
             "CVE-2026-119926",
+            "CVE-2026-122184",
             "CVE-2026-128180",
             "CVE-2026-81970",
             "CVE-2026-85937",
@@ -27991,7 +27997,7 @@
     }
   },
   "schema": 2,
-  "checked_utc": "2026-12-10T22:42:15Z",
+  "checked_utc": "2026-12-11T21:30:35Z",
   "sources": [
     "https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information",
     "https://learn.microsoft.com/en-us/windows/release-health/release-information",
